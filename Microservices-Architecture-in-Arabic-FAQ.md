@@ -1,5 +1,4 @@
-In this FAQ you can find most asked questions related to our talks.
-You can find the video list on [Microservices Architecture in Arabic](https://www.youtube.com/watch?v=9pGXaUaMyBo&list=PLgAqrVq84PDdfiDow3YVsgc1q34JD415Z)
+## In this FAQ you can find most asked questions related to our talks. You can also watch the talks videos on [Microservices Architecture in Arabic](https://www.youtube.com/watch?v=9pGXaUaMyBo&list=PLgAqrVq84PDdfiDow3YVsgc1q34JD415Z)
 
 # What are these talks about?
 The talks are about microservices architecture and microservices in action, you can learn inside the followings:
