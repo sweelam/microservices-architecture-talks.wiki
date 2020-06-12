@@ -21,7 +21,7 @@ The talks are for all level from beginners to professionals
 There is no prerequisite for the talks however, having some basic knowledge about enterprise applications will be good. 
 
 # Is there any practical part of the talks?
-The talk contains a practical part at the end to apply what we have learned through the talks.
+The talk contains a practical part at the end to apply what we have learned through the talks, and some short demos through the talks.
 
 # Which programming language is used in the talks?
 The practical part is implemented in Java and Spring boot framework. However, you can use any language and framework from your choice.
