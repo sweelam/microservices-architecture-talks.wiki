@@ -1,7 +1,7 @@
 ## In this FAQ you can find the most asked questions related to our talks. You can also watch the talks videos on [Microservices Architecture in Arabic](https://www.youtube.com/watch?v=9pGXaUaMyBo&list=PLgAqrVq84PDdfiDow3YVsgc1q34JD415Z)
 
 # What are these talks about?
-The talks are about the distributed system and the so-called microservices architecture and microservices in practice, you can learn inside the followings:
+The talks are about the distributed systems and the so-called microservices architecture and microservices in practice, you can learn inside the followings:
 1. Distributed Systems concepts 
 2. Microservices Architecture
 3. Microservices Core Principles
